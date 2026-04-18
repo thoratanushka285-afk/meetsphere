@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #1e293b;
+}
+
+.nav-links a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+/* Layout */
+.dashboard {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: #1e293b;
+  padding: 20px;
+  height: 100vh;
+}
+
+.sidebar a {
+  display: block;
+  margin: 10px 0;
+  color: white;
+  text-decoration: none;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Buttons */
+.join-btn {
+  background: #22c55e;
+  border: none;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+/* Right Panel */
+.right {
+  width: 200px;
+  background: #1e293b;
+  padding: 20px;
+}
+
+.mini-card {
+  background: #334155;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+
+/* Form */
+.form-page {
+  text-align: center;
+  padding: 40px;
+}
+
+.form input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;
+}
